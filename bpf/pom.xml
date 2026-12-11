@@ -137,7 +137,7 @@
     <dependency>
       <groupId>me.bechberger</groupId>
       <artifactId>rawbpf</artifactId>
-      <version>0.1.7-scx-enabled-SNAPSHOT</version>
+      <version>0.1.7-scx-enabled</version>
     </dependency>
     <dependency>
       <groupId>me.bechberger</groupId>
